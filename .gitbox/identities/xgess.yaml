@@ -1,0 +1,12 @@
+github_user: xgess
+keys:
+    - type: ssh-ed25519
+      fingerprint: SHA256:hVsVnKY/foR1uFxIlA88z1A0ZHeKr1IEhCdX0sRxS+0
+      public_key: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILXnBEfz6/w0QNlH2bR3tzNv1WvRGDzTTkwAU3LU1ThJ
+fetched_at: 2026-03-26T14:52:45.370261157Z
+source: github
+signed_by: andrewbudd
+signature:
+    signed_by: ""
+    format: ssh-rsa
+    blob: Zz7Md8B4HI/0XC+twTxofhXfkslLozu+8yiUIzUv7PnT2KDb3amCmVRtdZASgqPP4kAwclDICmfXvgGe3VFatMQAh5PbrmkRVnmRXUjcSFCjghcxkzLC2Kay+varKT5Ez6cfjIHmhcxhZ8Enh50bZW7ozsl3qLo2z6QQxgsi5e+2hOt82SzkC7Gw5u8rMESca5F6LhnpdWABdfqHBfSfbyZ0ZSMfhdLcuDNpr/Rh+yRvqxNSigdLYvmOARTibL+pUcbKwabWSDOQy8U0XhU/YURhDf6WhZRe0aUtO8giNyE5upMAG4BXIcQ4LG5lhWchdNgxD66UAE3NImBXixxMWFLeF1VAEnOJeTxV+cBOWox+8gKR2Q6VZX8nY6HMJ5pNq7s1Zx2AdbTB2pWfcL8OWpXfagWBgSC4FS8fJVkWWbYafmVBZO1lnP9z3FBJ0Q0abzZ0JKkFT3LP9bEK0VUKiLtiLutpmo1HpRsuh1iL1k2czMxsz7E5m8W5x3PO/aFo
